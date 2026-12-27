@@ -5,7 +5,7 @@
     "url": "https://github.com/priyanshuN"
   },
   "metadata": {
-    "description": "Everything I publish for Claude Code: kit (small skills), diagrams and triago."
+    "description": "Everything I publish for Claude Code: kit (small skills), diagrams, triago and jsonloupe."
   },
   "plugins": [
     {
@@ -53,6 +53,29 @@
         "human-in-the-loop",
         "code-review",
         "triage"
+      ],
+      "author": {
+        "name": "priyanshuN",
+        "url": "https://github.com/priyanshuN"
+      }
+    },
+    {
+      "name": "jsonloupe",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/priyanshuN/jsonloupe.git",
+        "ref": "claude-plugin"
+      },
+      "description": "Ask questions about JSON files on your computer, however large: exact counts, field profiles, comparisons, and Excel or CSV exports, without loading the file into the conversation. Runs locally, makes no network calls.",
+      "homepage": "https://jsonloupe.dev",
+      "license": "MIT",
+      "keywords": [
+        "json",
+        "jsonl",
+        "large-files",
+        "query",
+        "diff",
+        "mcp"
       ],
       "author": {
         "name": "priyanshuN",

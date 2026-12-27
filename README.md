@@ -10,6 +10,7 @@ This repo is also the catalog for everything I publish for Claude Code:
 | `kit` | this repo | Small skills. `/kit:handoff` passes a prompt or session context between two computers through a private claude.ai artifact. `/kit:ambition` makes a request more ambitious (altitude, depth, range); the `kit:range-scout` agent finds methods from outside fields |
 | `diagrams` | [priyanshuN/diagrams](https://github.com/priyanshuN/diagrams) | Flow and sequence diagrams as chat text, pictures and narrated walkthroughs; diagrams from recorded runs; interactive concept pages |
 | `triago` | [priyanshuN/triago](https://github.com/priyanshuN/triago) (npm `@triago/cli`) | Triage an agent's findings in a browser, one keystroke per item |
+| `jsonloupe` | [priyanshuN/jsonloupe](https://github.com/priyanshuN/jsonloupe) (branch `claude-plugin`) | Ask questions about JSON files too large to paste, and get exact answers |
 
 ## Install (once per computer)
 
@@ -18,6 +19,7 @@ This repo is also the catalog for everything I publish for Claude Code:
 /plugin install kit@skills
 /plugin install diagrams@skills      # optional
 /plugin install triago@skills        # optional
+/plugin install jsonloupe@skills     # optional; needs Node.js 18 or newer
 ```
 
 Install each plugin from one catalog only. Installing `diagrams` from both this catalog and
